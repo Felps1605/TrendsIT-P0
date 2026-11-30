@@ -15,7 +15,12 @@
     ```bash
     git clone https://github.com/Felps1605/TrendsIT-P0
     ```
+    tem pytest 9.2.0 tb
 
+    e a versão do python é  Python 3.14.2
+
+    incluir versões das bibliotecas 
+    
     Insira as variáveis de ambiente:
     
     Entre na pasta do repositório:
